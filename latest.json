@@ -1,0 +1,658 @@
+{
+  "generated_at": "2026-12-05T20:33:49+00:00",
+  "candles": 8640,
+  "data_from": "2026-11-05T20:30:00+00:00",
+  "data_to": "2026-12-05T20:25:00+00:00",
+  "snapshot": {
+    "time": "2026-12-05T20:25:00+00:00",
+    "price": 43264.2,
+    "change_pct": {
+      "5m": -0.24762747973328114,
+      "1h": 0.10805807832474645,
+      "4h": 1.9739927922746814,
+      "24h": -9.35656954416605
+    },
+    "trend_5m": "sterk dalend",
+    "higher_timeframes": {
+      "15min": {
+        "trend": "sterk dalend",
+        "change_pct_last": -0.03234884999838705
+      },
+      "1h": {
+        "trend": "sterk dalend",
+        "change_pct_last": 0.19337342840666238
+      }
+    },
+    "indicators": {
+      "ema9": 43276.29187804519,
+      "ema21": 43319.890115346534,
+      "ema50": 43335.985963729414,
+      "ema200": 44016.86233652866,
+      "rsi14": 47.63313323309065,
+      "macd_hist": 30.935880872396282,
+      "bb_pctb": 0.5178312607819647,
+      "bb_width_pct": 1.9178115733064414,
+      "atr14": 320.2309305205498,
+      "atr_pct_of_price": 0.7401753193646243,
+      "atr_percentile_1000": 0.455,
+      "vwap": 43572.5194921108,
+      "volume_z": -0.6671785015277414
+    },
+    "volatility_regime": "normaal",
+    "levels": {
+      "resistance": [
+        43716.3,
+        43890.0,
+        44301.2
+      ],
+      "resistance_touches": [
+        1,
+        1,
+        4
+      ],
+      "support": [
+        43151.6,
+        42723.1,
+        42306.8
+      ],
+      "support_touches": [
+        3,
+        2,
+        1
+      ],
+      "high_24h": 48949.1,
+      "low_24h": 40762.0
+    },
+    "score": -5,
+    "bias": "bearish",
+    "reasons": [
+      "-1 EMA9 onder EMA21",
+      "-1 prijs onder EMA50",
+      "-1 prijs onder EMA200",
+      "+1 MACD-histogram positief",
+      "-1 prijs onder dag-VWAP",
+      "-1 15min-trend sterk dalend",
+      "-1 1h-trend sterk dalend"
+    ]
+  },
+  "derivatives": {
+    "funding_rate": 3.52600221794e-05,
+    "next_funding_time": "2026-12-06T00:00:00+00:00",
+    "premium": -0.0003981665817861,
+    "open_interest_btc": 31679.003000000077,
+    "open_interest_usd": 1366926804.1479034
+  },
+  "monte_carlo": {
+    "price": 43264.2,
+    "sigma_5m_pct": 0.38568786552532397,
+    "vol_scale": 1.0,
+    "season_now": 0.8891553880574462,
+    "sd60": 0.01368740452959612,
+    "k50": 1.1721,
+    "k90": 1.2613,
+    "horizons": {
+      "5m": {
+        "bars": 1,
+        "p05": 42964.43764937671,
+        "p25": 43158.76892854521,
+        "p50": 43262.59561769464,
+        "p75": 43365.996456239816,
+        "p95": 43568.77927777777,
+        "expected_abs_move_pct": 0.33649174488275,
+        "touch_prob": {
+          "+0.25%": 0.23845,
+          "-0.25%": 0.2454,
+          "+0.5%": 0.10285,
+          "-0.5%": 0.0946,
+          "+1.0%": 0.0202,
+          "-1.0%": 0.023,
+          "resistance@43716.3": 0.0175,
+          "support@43151.6": 0.2369
+        }
+      },
+      "15m": {
+        "bars": 3,
+        "p05": 42735.59663029761,
+        "p25": 43081.36146255901,
+        "p50": 43263.62250583053,
+        "p75": 43441.29212033293,
+        "p95": 43785.64430644949,
+        "expected_abs_move_pct": 0.5736711671959732,
+        "touch_prob": {
+          "+0.25%": 0.45425,
+          "-0.25%": 0.468,
+          "+0.5%": 0.2756,
+          "-0.5%": 0.27775,
+          "+1.0%": 0.0912,
+          "-1.0%": 0.0934,
+          "resistance@43716.3": 0.0831,
+          "support@43151.6": 0.45865
+        }
+      },
+      "30m": {
+        "bars": 6,
+        "p05": 42517.89293475068,
+        "p25": 43008.433946215744,
+        "p50": 43259.89048786322,
+        "p75": 43516.842648212834,
+        "p95": 44004.91700340099,
+        "expected_abs_move_pct": 0.8052569537184908,
+        "touch_prob": {
+          "+0.25%": 0.58515,
+          "-0.25%": 0.59535,
+          "+0.5%": 0.41915,
+          "-0.5%": 0.42225,
+          "+1.0%": 0.1922,
+          "-1.0%": 0.198,
+          "resistance@43716.3": 0.1794,
+          "support@43151.6": 0.5871
+        }
+      },
+      "60m": {
+        "bars": 12,
+        "p05": 42178.39097234882,
+        "p25": 42888.298479993595,
+        "p50": 43257.94707111406,
+        "p75": 43623.24093554936,
+        "p95": 44329.58454138451,
+        "expected_abs_move_pct": 1.1653765037372188,
+        "touch_prob": {
+          "+0.25%": 0.69405,
+          "-0.25%": 0.704,
+          "+0.5%": 0.55865,
+          "-0.5%": 0.5643,
+          "+1.0%": 0.3379,
+          "-1.0%": 0.34525,
+          "resistance@43716.3": 0.32245,
+          "support@43151.6": 0.69735
+        }
+      }
+    }
+  },
+  "direction_model": {
+    "horizon_bars": 3,
+    "horizon_min": 15,
+    "p_up": 0.49408326038712014,
+    "train_samples": 3000,
+    "base_rate_up": 0.4786666666666667,
+    "top_features": {
+      "r1": -0.06504815494061274,
+      "bbw": -0.06167073462865073,
+      "volz": -0.059418396844274635,
+      "pctb": 0.04592390774875533,
+      "d_vwap": -0.04021579812714496
+    },
+    "p_up_raw": 0.48763998409676235
+  },
+  "backtest": {
+    "horizon_bars": 3,
+    "oos_predictions": 5587,
+    "accuracy": 0.5160193305888671,
+    "baseline_always_up": 0.47109361016645784,
+    "baseline_best": 0.5289063898335422,
+    "brier": 0.2498166900504007,
+    "brier_coinflip": 0.25,
+    "confident_share": 0.3291569715410775,
+    "confident_accuracy": 0.5475802066340403,
+    "trades_nonoverlap": 1863,
+    "avg_gross_return_pct_per_trade": 0.001829981822597248,
+    "avg_net_return_pct_per_trade": -0.048170018177402754,
+    "confident_trades": 613,
+    "confident_avg_net_return_pct": -0.01719960270077859,
+    "fee_roundtrip_pct": 0.05
+  },
+  "model_verdict": "geen aantoonbare voorsprong op toeval – richtingskans niet zwaar laten wegen",
+  "model_version": "v3",
+  "learning": {
+    "calibration": {
+      "c50": 0.6217,
+      "c90": 1.8181,
+      "c50_candles": 0.5536,
+      "c90_candles": 1.7083,
+      "c50_history": 0.6393,
+      "c90_history": 1.8466,
+      "dir_scale": 0.4787,
+      "n_history_range": 771,
+      "n_history_direction": 2123,
+      "event_m0": 9.523,
+      "event_m1": 0.813,
+      "event_n": 3,
+      "k50": 1.1721,
+      "k90": 1.2613,
+      "season_now": 0.8891553880574462
+    },
+    "track_record": {
+      "n_direction": 2123,
+      "n_range": 2120,
+      "hit_rate": 0.5195478097032501,
+      "share_up": 0.47715496938294866,
+      "brier_raw": 0.25049221935468674,
+      "brier_calibrated": 0.24968816299105043,
+      "coverage_90": 0.8806603773584906,
+      "coverage_50": 0.5214723926380368,
+      "since": "2026-11-13 10:35",
+      "n_replay": 1344,
+      "n_live": 779
+    },
+    "recent_live": [
+      {
+        "time": "2026-12-05T20:10:00+00:00",
+        "price": 43278.2,
+        "p_up": 0.4924,
+        "went_up": false,
+        "correct": true,
+        "price_60m": null,
+        "inside_90": null
+      },
+      {
+        "time": "2026-12-05T19:55:00+00:00",
+        "price": 43180.7,
+        "p_up": 0.4724,
+        "went_up": true,
+        "correct": false,
+        "price_60m": null,
+        "inside_90": null
+      },
+      {
+        "time": "2026-12-05T19:40:00+00:00",
+        "price": 42894.7,
+        "p_up": 0.495,
+        "went_up": true,
+        "correct": false,
+        "price_60m": null,
+        "inside_90": null
+      },
+      {
+        "time": "2026-12-05T19:25:00+00:00",
+        "price": 43217.5,
+        "p_up": 0.4874,
+        "went_up": false,
+        "correct": true,
+        "price_60m": 43264.2,
+        "inside_90": true
+      },
+      {
+        "time": "2026-12-05T19:10:00+00:00",
+        "price": 43393.6,
+        "p_up": 0.4897,
+        "went_up": false,
+        "correct": true,
+        "price_60m": 43278.2,
+        "inside_90": true
+      },
+      {
+        "time": "2026-12-05T18:55:00+00:00",
+        "price": 43558.5,
+        "p_up": 0.4942,
+        "went_up": false,
+        "correct": true,
+        "price_60m": 43180.7,
+        "inside_90": true
+      },
+      {
+        "time": "2026-12-05T18:40:00+00:00",
+        "price": 43426.3,
+        "p_up": 0.4981,
+        "went_up": true,
+        "correct": false,
+        "price_60m": 42894.7,
+        "inside_90": true
+      },
+      {
+        "time": "2026-12-05T18:25:00+00:00",
+        "price": 44011.5,
+        "p_up": 0.4907,
+        "went_up": false,
+        "correct": true,
+        "price_60m": 43217.5,
+        "inside_90": true
+      },
+      {
+        "time": "2026-12-05T18:10:00+00:00",
+        "price": 44285.1,
+        "p_up": 0.4847,
+        "went_up": false,
+        "correct": true,
+        "price_60m": 43393.6,
+        "inside_90": true
+      },
+      {
+        "time": "2026-12-05T17:55:00+00:00",
+        "price": 44388.5,
+        "p_up": 0.4814,
+        "went_up": false,
+        "correct": true,
+        "price_60m": 43558.5,
+        "inside_90": true
+      },
+      {
+        "time": "2026-12-05T17:40:00+00:00",
+        "price": 44722.2,
+        "p_up": 0.4501,
+        "went_up": false,
+        "correct": true,
+        "price_60m": 43426.3,
+        "inside_90": true
+      },
+      {
+        "time": "2026-12-05T17:25:00+00:00",
+        "price": 44362.2,
+        "p_up": 0.46,
+        "went_up": true,
+        "correct": false,
+        "price_60m": 44011.5,
+        "inside_90": true
+      }
+    ],
+    "scoreboard": {
+      "daily": [
+        {
+          "date": "2026-11-13",
+          "n": 54,
+          "wis": 0.23964,
+          "wis_base": 0.23741,
+          "skill": -0.0094,
+          "cov50": 0.63,
+          "cov90": 0.889,
+          "live_share": 0.0,
+          "version": "v1"
+        },
+        {
+          "date": "2026-11-14",
+          "n": 96,
+          "wis": 0.3479,
+          "wis_base": 0.34077,
+          "skill": -0.0209,
+          "cov50": 0.552,
+          "cov90": 0.812,
+          "live_share": 0.0,
+          "version": "v1"
+        },
+        {
+          "date": "2026-11-15",
+          "n": 96,
+          "wis": 0.42799,
+          "wis_base": 0.49686,
+          "skill": 0.1386,
+          "cov50": 0.573,
+          "cov90": 0.854,
+          "live_share": 0.0,
+          "version": "v1"
+        },
+        {
+          "date": "2026-11-16",
+          "n": 96,
+          "wis": 0.26493,
+          "wis_base": 0.27411,
+          "skill": 0.0335,
+          "cov50": 0.521,
+          "cov90": 0.917,
+          "live_share": 0.0,
+          "version": "v1"
+        },
+        {
+          "date": "2026-11-17",
+          "n": 96,
+          "wis": 0.25732,
+          "wis_base": 0.25254,
+          "skill": -0.019,
+          "cov50": 0.542,
+          "cov90": 0.906,
+          "live_share": 0.0,
+          "version": "v1"
+        },
+        {
+          "date": "2026-11-18",
+          "n": 96,
+          "wis": 0.24408,
+          "wis_base": 0.2481,
+          "skill": 0.0162,
+          "cov50": 0.458,
+          "cov90": 0.854,
+          "live_share": 0.0,
+          "version": "v1"
+        },
+        {
+          "date": "2026-11-19",
+          "n": 96,
+          "wis": 0.26023,
+          "wis_base": 0.26572,
+          "skill": 0.0207,
+          "cov50": 0.552,
+          "cov90": 0.948,
+          "live_share": 0.0,
+          "version": "v1"
+        },
+        {
+          "date": "2026-11-20",
+          "n": 96,
+          "wis": 0.41182,
+          "wis_base": 0.41027,
+          "skill": -0.0038,
+          "cov50": 0.573,
+          "cov90": 0.896,
+          "live_share": 0.0,
+          "version": "v1"
+        },
+        {
+          "date": "2026-11-21",
+          "n": 96,
+          "wis": 0.60085,
+          "wis_base": 0.64207,
+          "skill": 0.0642,
+          "cov50": 0.656,
+          "cov90": 0.833,
+          "live_share": 0.0,
+          "version": "v1"
+        },
+        {
+          "date": "2026-11-22",
+          "n": 96,
+          "wis": 0.30535,
+          "wis_base": 0.31121,
+          "skill": 0.0188,
+          "cov50": 0.583,
+          "cov90": 0.865,
+          "live_share": 0.0,
+          "version": "v1"
+        },
+        {
+          "date": "2026-11-23",
+          "n": 96,
+          "wis": 0.39749,
+          "wis_base": 0.38229,
+          "skill": -0.0398,
+          "cov50": 0.698,
+          "cov90": 0.917,
+          "live_share": 0.0,
+          "version": "v1"
+        },
+        {
+          "date": "2026-11-24",
+          "n": 96,
+          "wis": 0.31003,
+          "wis_base": 0.31141,
+          "skill": 0.0044,
+          "cov50": 0.448,
+          "cov90": 0.844,
+          "live_share": 0.0,
+          "version": "v1"
+        },
+        {
+          "date": "2026-11-25",
+          "n": 96,
+          "wis": 0.30977,
+          "wis_base": 0.31776,
+          "skill": 0.0251,
+          "cov50": 0.448,
+          "cov90": 0.844,
+          "live_share": 0.0,
+          "version": "v1"
+        },
+        {
+          "date": "2026-11-26",
+          "n": 96,
+          "wis": 0.1817,
+          "wis_base": 0.18989,
+          "skill": 0.0431,
+          "cov50": 0.469,
+          "cov90": 0.844,
+          "live_share": 0.0,
+          "version": "v1"
+        },
+        {
+          "date": "2026-11-27",
+          "n": 90,
+          "wis": 0.30612,
+          "wis_base": 0.32214,
+          "skill": 0.0497,
+          "cov50": 0.644,
+          "cov90": 0.9,
+          "live_share": 0.53,
+          "version": "v1"
+        },
+        {
+          "date": "2026-11-28",
+          "n": 96,
+          "wis": 0.12354,
+          "wis_base": 0.14999,
+          "skill": 0.1764,
+          "cov50": 0.531,
+          "cov90": 0.906,
+          "live_share": 1.0,
+          "version": "v3"
+        },
+        {
+          "date": "2026-11-29",
+          "n": 73,
+          "wis": 0.32628,
+          "wis_base": 0.3295,
+          "skill": 0.0098,
+          "cov50": 0.466,
+          "cov90": 0.795,
+          "live_share": 1.0,
+          "version": "v3"
+        },
+        {
+          "date": "2026-11-30",
+          "n": 96,
+          "wis": 0.29312,
+          "wis_base": 0.28722,
+          "skill": -0.0206,
+          "cov50": 0.354,
+          "cov90": 0.875,
+          "live_share": 1.0,
+          "version": "v3"
+        },
+        {
+          "date": "2026-12-01",
+          "n": 96,
+          "wis": 0.25318,
+          "wis_base": 0.24954,
+          "skill": -0.0146,
+          "cov50": 0.552,
+          "cov90": 0.927,
+          "live_share": 1.0,
+          "version": "v3"
+        },
+        {
+          "date": "2026-12-02",
+          "n": 96,
+          "wis": 0.21535,
+          "wis_base": 0.21032,
+          "skill": -0.0239,
+          "cov50": 0.438,
+          "cov90": 0.958,
+          "live_share": 1.0,
+          "version": "v3"
+        },
+        {
+          "date": "2026-12-03",
+          "n": 96,
+          "wis": 0.96705,
+          "wis_base": 0.98268,
+          "skill": 0.0159,
+          "cov50": 0.354,
+          "cov90": 0.833,
+          "live_share": 1.0,
+          "version": "v3"
+        },
+        {
+          "date": "2026-12-04",
+          "n": 96,
+          "wis": 0.88947,
+          "wis_base": 0.87737,
+          "skill": -0.0138,
+          "cov50": 0.438,
+          "cov90": 0.885,
+          "live_share": 1.0,
+          "version": "v3"
+        },
+        {
+          "date": "2026-12-05",
+          "n": 78,
+          "wis": 0.8751,
+          "wis_base": 0.87974,
+          "skill": 0.0053,
+          "cov50": 0.564,
+          "cov90": 0.949,
+          "live_share": 1.0,
+          "version": "v3"
+        }
+      ],
+      "last7": {
+        "n": 649,
+        "wis": 0.53161,
+        "wis_base": 0.53086,
+        "skill": -0.0014,
+        "cov50": 0.453,
+        "cov90": 0.892,
+        "live_share": 1.0,
+        "version": "v3"
+      },
+      "by_version": {
+        "v1": {
+          "n": 1349,
+          "wis": 0.32449,
+          "wis_base": 0.33275,
+          "skill": 0.0248,
+          "cov50": 0.554,
+          "cov90": 0.873,
+          "live_share": 0.0,
+          "version": "v1"
+        },
+        "v3": {
+          "n": 770,
+          "wis": 0.48403,
+          "wis_base": 0.48937,
+          "skill": 0.0109,
+          "cov50": 0.465,
+          "cov90": 0.894,
+          "live_share": 1.0,
+          "version": "v3"
+        }
+      }
+    },
+    "orderflow": {
+      "status": "getest",
+      "bars": 2498,
+      "needed": 2000,
+      "days": 8.7,
+      "since": "2026-11-27 04:20",
+      "base": {
+        "accuracy": 0.5351170568561873,
+        "brier": 0.24859201059790592,
+        "n": 1196
+      },
+      "with_orderflow": {
+        "accuracy": 0.5234113712374582,
+        "brier": 0.24916408827815514,
+        "n": 1196
+      },
+      "verdict": "orderflow voegt (nog) niets aantoonbaars toe"
+    }
+  },
+  "disclaimer": "Dit is een statistische analyse, geen financieel advies. 5-minuten bewegingen van BTC zijn grotendeels ruis; gebruik de kansen als bandbreedte, niet als zekerheid.",
+  "source": "okx",
+  "agent_summary": null
+}

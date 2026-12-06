@@ -1,0 +1,460 @@
+{
+  "calibration": {
+    "c50": 0.6234,
+    "c90": 1.7944,
+    "c50_candles": 0.5554,
+    "c90_candles": 1.7111,
+    "c50_history": 0.6393,
+    "c90_history": 1.8139,
+    "dir_scale": 0.4144,
+    "n_history_range": 851,
+    "n_history_direction": 2203,
+    "event_m0": 11.468,
+    "event_m1": 0.834,
+    "event_n": 2,
+    "k50": 1.1837,
+    "k90": 1.2671,
+    "season_now": 0.9262637023974513
+  },
+  "track_record": {
+    "n_direction": 2203,
+    "n_range": 2200,
+    "hit_rate": 0.5152065365410804,
+    "share_up": 0.4820699046754426,
+    "brier_raw": 0.25085435455288246,
+    "brier_calibrated": 0.24985344788924194,
+    "coverage_90": 0.8822727272727273,
+    "coverage_50": 0.5206912232833106,
+    "since": "2026-11-13 10:35",
+    "n_replay": 1344,
+    "n_live": 859
+  },
+  "recent_live": [
+    {
+      "time": "2026-12-06T16:10:00+00:00",
+      "price": 46691.6,
+      "p_up": 0.4671,
+      "went_up": true,
+      "correct": false,
+      "price_60m": null,
+      "inside_90": null
+    },
+    {
+      "time": "2026-12-06T15:55:00+00:00",
+      "price": 46395.5,
+      "p_up": 0.4876,
+      "went_up": true,
+      "correct": false,
+      "price_60m": null,
+      "inside_90": null
+    },
+    {
+      "time": "2026-12-06T15:40:00+00:00",
+      "price": 46759.6,
+      "p_up": 0.4722,
+      "went_up": false,
+      "correct": true,
+      "price_60m": null,
+      "inside_90": null
+    },
+    {
+      "time": "2026-12-06T15:25:00+00:00",
+      "price": 46736.9,
+      "p_up": 0.4601,
+      "went_up": true,
+      "correct": false,
+      "price_60m": 46730.0,
+      "inside_90": true
+    },
+    {
+      "time": "2026-12-06T15:10:00+00:00",
+      "price": 46104.7,
+      "p_up": 0.4873,
+      "went_up": true,
+      "correct": false,
+      "price_60m": 46691.6,
+      "inside_90": true
+    },
+    {
+      "time": "2026-12-06T14:55:00+00:00",
+      "price": 45966.7,
+      "p_up": 0.4765,
+      "went_up": true,
+      "correct": false,
+      "price_60m": 46395.5,
+      "inside_90": true
+    },
+    {
+      "time": "2026-12-06T14:40:00+00:00",
+      "price": 46262.3,
+      "p_up": 0.4772,
+      "went_up": false,
+      "correct": true,
+      "price_60m": 46759.6,
+      "inside_90": true
+    },
+    {
+      "time": "2026-12-06T14:25:00+00:00",
+      "price": 45888.1,
+      "p_up": 0.4801,
+      "went_up": true,
+      "correct": false,
+      "price_60m": 46736.9,
+      "inside_90": true
+    },
+    {
+      "time": "2026-12-06T14:10:00+00:00",
+      "price": 46103.9,
+      "p_up": 0.4759,
+      "went_up": false,
+      "correct": true,
+      "price_60m": 46104.7,
+      "inside_90": true
+    },
+    {
+      "time": "2026-12-06T13:55:00+00:00",
+      "price": 46041.3,
+      "p_up": 0.4821,
+      "went_up": true,
+      "correct": false,
+      "price_60m": 45966.7,
+      "inside_90": true
+    },
+    {
+      "time": "2026-12-06T13:40:00+00:00",
+      "price": 45895.0,
+      "p_up": 0.4778,
+      "went_up": true,
+      "correct": false,
+      "price_60m": 46262.3,
+      "inside_90": true
+    },
+    {
+      "time": "2026-12-06T13:25:00+00:00",
+      "price": 46500.2,
+      "p_up": 0.4726,
+      "went_up": false,
+      "correct": true,
+      "price_60m": 45888.1,
+      "inside_90": true
+    }
+  ],
+  "scoreboard": {
+    "daily": [
+      {
+        "date": "2026-11-13",
+        "n": 54,
+        "wis": 0.23964,
+        "wis_base": 0.23741,
+        "skill": -0.0094,
+        "cov50": 0.63,
+        "cov90": 0.889,
+        "live_share": 0.0,
+        "version": "v1"
+      },
+      {
+        "date": "2026-11-14",
+        "n": 96,
+        "wis": 0.3479,
+        "wis_base": 0.34077,
+        "skill": -0.0209,
+        "cov50": 0.552,
+        "cov90": 0.812,
+        "live_share": 0.0,
+        "version": "v1"
+      },
+      {
+        "date": "2026-11-15",
+        "n": 96,
+        "wis": 0.42799,
+        "wis_base": 0.49686,
+        "skill": 0.1386,
+        "cov50": 0.573,
+        "cov90": 0.854,
+        "live_share": 0.0,
+        "version": "v1"
+      },
+      {
+        "date": "2026-11-16",
+        "n": 96,
+        "wis": 0.26493,
+        "wis_base": 0.27411,
+        "skill": 0.0335,
+        "cov50": 0.521,
+        "cov90": 0.917,
+        "live_share": 0.0,
+        "version": "v1"
+      },
+      {
+        "date": "2026-11-17",
+        "n": 96,
+        "wis": 0.25732,
+        "wis_base": 0.25254,
+        "skill": -0.019,
+        "cov50": 0.542,
+        "cov90": 0.906,
+        "live_share": 0.0,
+        "version": "v1"
+      },
+      {
+        "date": "2026-11-18",
+        "n": 96,
+        "wis": 0.24408,
+        "wis_base": 0.2481,
+        "skill": 0.0162,
+        "cov50": 0.458,
+        "cov90": 0.854,
+        "live_share": 0.0,
+        "version": "v1"
+      },
+      {
+        "date": "2026-11-19",
+        "n": 96,
+        "wis": 0.26023,
+        "wis_base": 0.26572,
+        "skill": 0.0207,
+        "cov50": 0.552,
+        "cov90": 0.948,
+        "live_share": 0.0,
+        "version": "v1"
+      },
+      {
+        "date": "2026-11-20",
+        "n": 96,
+        "wis": 0.41182,
+        "wis_base": 0.41027,
+        "skill": -0.0038,
+        "cov50": 0.573,
+        "cov90": 0.896,
+        "live_share": 0.0,
+        "version": "v1"
+      },
+      {
+        "date": "2026-11-21",
+        "n": 96,
+        "wis": 0.60085,
+        "wis_base": 0.64207,
+        "skill": 0.0642,
+        "cov50": 0.656,
+        "cov90": 0.833,
+        "live_share": 0.0,
+        "version": "v1"
+      },
+      {
+        "date": "2026-11-22",
+        "n": 96,
+        "wis": 0.30535,
+        "wis_base": 0.31121,
+        "skill": 0.0188,
+        "cov50": 0.583,
+        "cov90": 0.865,
+        "live_share": 0.0,
+        "version": "v1"
+      },
+      {
+        "date": "2026-11-23",
+        "n": 96,
+        "wis": 0.39749,
+        "wis_base": 0.38229,
+        "skill": -0.0398,
+        "cov50": 0.698,
+        "cov90": 0.917,
+        "live_share": 0.0,
+        "version": "v1"
+      },
+      {
+        "date": "2026-11-24",
+        "n": 96,
+        "wis": 0.31003,
+        "wis_base": 0.31141,
+        "skill": 0.0044,
+        "cov50": 0.448,
+        "cov90": 0.844,
+        "live_share": 0.0,
+        "version": "v1"
+      },
+      {
+        "date": "2026-11-25",
+        "n": 96,
+        "wis": 0.30977,
+        "wis_base": 0.31776,
+        "skill": 0.0251,
+        "cov50": 0.448,
+        "cov90": 0.844,
+        "live_share": 0.0,
+        "version": "v1"
+      },
+      {
+        "date": "2026-11-26",
+        "n": 96,
+        "wis": 0.1817,
+        "wis_base": 0.18989,
+        "skill": 0.0431,
+        "cov50": 0.469,
+        "cov90": 0.844,
+        "live_share": 0.0,
+        "version": "v1"
+      },
+      {
+        "date": "2026-11-27",
+        "n": 90,
+        "wis": 0.30612,
+        "wis_base": 0.32214,
+        "skill": 0.0497,
+        "cov50": 0.644,
+        "cov90": 0.9,
+        "live_share": 0.53,
+        "version": "v1"
+      },
+      {
+        "date": "2026-11-28",
+        "n": 96,
+        "wis": 0.12354,
+        "wis_base": 0.14999,
+        "skill": 0.1764,
+        "cov50": 0.531,
+        "cov90": 0.906,
+        "live_share": 1.0,
+        "version": "v3"
+      },
+      {
+        "date": "2026-11-29",
+        "n": 73,
+        "wis": 0.32628,
+        "wis_base": 0.3295,
+        "skill": 0.0098,
+        "cov50": 0.466,
+        "cov90": 0.795,
+        "live_share": 1.0,
+        "version": "v3"
+      },
+      {
+        "date": "2026-11-30",
+        "n": 96,
+        "wis": 0.29312,
+        "wis_base": 0.28722,
+        "skill": -0.0206,
+        "cov50": 0.354,
+        "cov90": 0.875,
+        "live_share": 1.0,
+        "version": "v3"
+      },
+      {
+        "date": "2026-12-01",
+        "n": 96,
+        "wis": 0.25318,
+        "wis_base": 0.24954,
+        "skill": -0.0146,
+        "cov50": 0.552,
+        "cov90": 0.927,
+        "live_share": 1.0,
+        "version": "v3"
+      },
+      {
+        "date": "2026-12-02",
+        "n": 96,
+        "wis": 0.21535,
+        "wis_base": 0.21032,
+        "skill": -0.0239,
+        "cov50": 0.438,
+        "cov90": 0.958,
+        "live_share": 1.0,
+        "version": "v3"
+      },
+      {
+        "date": "2026-12-03",
+        "n": 96,
+        "wis": 0.96705,
+        "wis_base": 0.98268,
+        "skill": 0.0159,
+        "cov50": 0.354,
+        "cov90": 0.833,
+        "live_share": 1.0,
+        "version": "v3"
+      },
+      {
+        "date": "2026-12-04",
+        "n": 96,
+        "wis": 0.88947,
+        "wis_base": 0.87737,
+        "skill": -0.0138,
+        "cov50": 0.438,
+        "cov90": 0.885,
+        "live_share": 1.0,
+        "version": "v3"
+      },
+      {
+        "date": "2026-12-05",
+        "n": 96,
+        "wis": 0.82222,
+        "wis_base": 0.83721,
+        "skill": 0.0179,
+        "cov50": 0.552,
+        "cov90": 0.948,
+        "live_share": 1.0,
+        "version": "v3"
+      },
+      {
+        "date": "2026-12-06",
+        "n": 62,
+        "wis": 0.58183,
+        "wis_base": 0.61747,
+        "skill": 0.0577,
+        "cov50": 0.5,
+        "cov90": 0.919,
+        "live_share": 1.0,
+        "version": "v3"
+      }
+    ],
+    "last7": {
+      "n": 672,
+      "wis": 0.56567,
+      "wis_base": 0.56919,
+      "skill": 0.0062,
+      "cov50": 0.449,
+      "cov90": 0.897,
+      "live_share": 1.0,
+      "version": "v3"
+    },
+    "by_version": {
+      "v1": {
+        "n": 1349,
+        "wis": 0.32449,
+        "wis_base": 0.33275,
+        "skill": 0.0248,
+        "cov50": 0.554,
+        "cov90": 0.873,
+        "live_share": 0.0,
+        "version": "v1"
+      },
+      "v3": {
+        "n": 850,
+        "wis": 0.49348,
+        "wis_base": 0.50218,
+        "skill": 0.0173,
+        "cov50": 0.468,
+        "cov90": 0.896,
+        "live_share": 1.0,
+        "version": "v3"
+      }
+    }
+  },
+  "orderflow": {
+    "status": "getest",
+    "bars": 2738,
+    "needed": 2000,
+    "days": 9.5,
+    "since": "2026-11-27 04:20",
+    "base": {
+      "accuracy": 0.5167173252279635,
+      "brier": 0.2514200467903836,
+      "n": 1316
+    },
+    "with_orderflow": {
+      "accuracy": 0.5106382978723404,
+      "brier": 0.2521721336094101,
+      "n": 1316
+    },
+    "verdict": "orderflow voegt (nog) niets aantoonbaars toe"
+  }
+}
